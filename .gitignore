@@ -3,3 +3,6 @@ __pycache__/
 .hypothesis/
 node_modules/
 /tree-sitter
+build/
+dist/
+*.egg-info/

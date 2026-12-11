@@ -2,11 +2,11 @@
 import math
 import random
 
-from ast_nodes import (Assign, BinOp, Block, Bool, Call, CallStmt, FunDef, If, Let, Logical, Num, Print,
+from .ast_nodes import (Assign, BinOp, Block, Bool, Call, CallStmt, FunDef, If, Let, Logical, Num, Print,
                        Repeat, Return, Roll, Seed, Str, UnaryOp, Var, While)
-from environment import Environment
-from lexer import LangError
-from parser import parse
+from .environment import Environment
+from .lexer import LangError
+from .parser import parse
 
 
 class Runtime:

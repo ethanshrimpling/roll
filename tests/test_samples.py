@@ -7,8 +7,8 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from interpreter import run  # noqa: E402
-from lexer import LangError  # noqa: E402
+from roll.interpreter import run  # noqa: E402
+from roll.lexer import LangError  # noqa: E402
 
 
 def lines_of(source):

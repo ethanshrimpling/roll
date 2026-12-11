@@ -1,0 +1,11 @@
+# The README's first program.
+seed 42;
+
+fun attack(bonus) {
+  return roll 1d20 + bonus;
+}
+
+let strength = roll 4d6 keep highest 3;
+print "strength: " + strength;
+print "attack roll: " + attack(5);
+print "saving throw with advantage: " + roll 1d20 advantage;

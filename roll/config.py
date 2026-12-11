@@ -2,7 +2,7 @@
 import json
 import os
 
-PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "roll.json")
+PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "roll.json")
 
 
 class ConfigError(Exception):

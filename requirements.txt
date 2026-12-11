@@ -1,0 +1,2 @@
+pytest==9.1.1        # optional locally: `python3 -m unittest discover tests` works without it
+pytest-cov==7.1.0    # the 70% coverage check in .github/workflows/test.yml

@@ -1,16 +1,11 @@
 """Parser: turns tokens into a tree, one function per grammar rule.
-
-    program -> stmt*
-    stmt    -> "let" IDENT "=" expr ";" | "print" expr ";"
-    expr    -> term (("+" | "-") term)*
-    term    -> factor (("*" | "/") factor)*
-    factor  -> NUM | IDENT | "(" expr ")"
 """
 import math
-from ast_nodes import (Assign, BinOp, Block, Bool, Call, CallStmt, FunDef, If, Let, Logical, Num, Print,
+from .ast_nodes import (Assign, BinOp, Block, Bool, Call, CallStmt, FunDef, If, Let, Logical, Num, Print,
                        Repeat, Return, Roll, Seed, Str, UnaryOp, Var, While)
-from lexer import LangError, tokenize
-import config
+from . import config
+from .lexer import LangError, tokenize
+
 
 COMPARISONS = {"EQEQ", "NEQ", "LT", "LE", "GT", "GE"}
 

@@ -9,12 +9,12 @@ import sys
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, os.path.join(ROOT, "src"))
+sys.path.insert(0, ROOT)
 
-from ast_nodes import Print, Roll, Seed  # noqa: E402
-from interpreter import Runtime, run  # noqa: E402
-from lexer import LangError, tokenize  # noqa: E402
-from parser import parse  # noqa: E402
+from roll.ast_nodes import Print, Roll, Seed  # noqa: E402
+from roll.interpreter import Runtime, run  # noqa: E402
+from roll.lexer import LangError, tokenize  # noqa: E402
+from roll.parser import parse  # noqa: E402
 
 
 def kinds(source):
