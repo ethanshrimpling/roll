@@ -1,0 +1,14 @@
+{
+  "grammars": [
+    {
+      "scope": "source.roll",
+      "file-types": ["lang"]
+    }
+  ],
+    "metadata": {
+      "version": "0.1.0",
+      "license": "MIT",
+      "description": "tree-sitter grammar for Roll, a dice-game scripting language",
+      "authors": [{ "name": "Ethan Shrimpling" }]
+    }
+  }

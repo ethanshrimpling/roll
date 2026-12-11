@@ -1,0 +1,6 @@
+# Demo for the error squiggle: open this file in VS Code with the extension.
+# Line 5 has a dice count of zero, which Roll's parser rejects before running.
+seed 42;
+let attack = roll 1d20 + 4;
+let damage = roll 0d6;
+print damage;

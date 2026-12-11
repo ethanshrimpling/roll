@@ -1,0 +1,32 @@
+# Roll's niche: a seeded D&D-style fight using dice, modifiers, and functions.
+seed 42;
+
+fun ability_score() {
+  return roll 4d6 keep highest 3;      # the classic character-creation roll
+}
+
+fun attack(bonus, armor) {
+  let total = roll 1d20 + bonus;
+  if (total >= armor) {
+    return roll 1d8 + 2;                 # damage on a hit
+  }
+  return 0;
+}
+
+let strength = ability_score();
+print "strength: " + strength;
+
+let goblin_hp = 15;
+let round = 1;
+while (goblin_hp > 0 and round <= 6) {
+  let damage = attack(4, 12);
+  goblin_hp = goblin_hp - damage;
+  if (damage > 0) {
+    print "round " + round + ": hit for " + damage + ", goblin hp " + goblin_hp;
+  } else {
+    print "round " + round + ": miss";
+  }
+  round = round + 1;
+}
+
+print "lucky save: " + roll 1d20 advantage;

@@ -1,0 +1,31 @@
+# How often does an attack hit?  Estimate the odds by rolling 1,000 times,
+# with and without advantage.  A fixed seed makes the estimate repeatable.
+seed 7;
+
+fun count_hits(bonus, armor, trials, with_advantage) {
+  let hits = 0;
+  repeat (trials) {
+    let attack = 0;
+    if (with_advantage) {
+      attack = roll 1d20 advantage + bonus;
+    } else {
+      attack = roll 1d20 + bonus;
+    }
+    if (attack >= armor) {
+      hits = hits + 1;
+    }
+  }
+  return hits;
+}
+
+let trials = 1000;
+let plain = count_hits(5, 15, trials, false);
+let lucky = count_hits(5, 15, trials, true);
+print "plain: " + plain + " hits in " + trials + " (" + plain * 100 / trials + "%)";
+print "advantage: " + lucky + " hits in " + trials + " (" + lucky * 100 / trials + "%)";
+print "advantage adds " + (lucky - plain) * 100 / trials + " percentage points";
+if (plain * 2 >= trials) {
+  print "verdict: this attack usually hits";
+} else {
+  print "verdict: this attack usually misses";
+}

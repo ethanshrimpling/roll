@@ -1,0 +1,4 @@
+round 1: hit, enemy hp 8
+round 2: hit, enemy hp 4
+round 3: crit! enemy hp -4
+enemy defeated: true

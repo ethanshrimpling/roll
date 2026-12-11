@@ -1,0 +1,44 @@
+{
+  "name": "roll",
+  "displayName": "Roll",
+  "description": "Syntax highlighting and error squiggles for Roll, a dice-game scripting language (CS374)",
+  "version": "0.0.1",
+  "publisher": "ethan-cs374",
+  "license": "MIT",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Programming Languages"],
+  "activationEvents": ["onLanguage:roll"],
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "roll",
+        "aliases": ["Roll", "roll"],
+        "extensions": [".lang"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "roll",
+        "scopeName": "source.roll",
+        "path": "./syntaxes/roll.tmLanguage.json"
+      }
+    ],
+    "configuration": {
+      "title": "Roll",
+      "properties": {
+        "roll.pythonPath": {
+          "type": "string",
+          "default": "",
+          "description": "Python command used for error checking. Empty means `python` on Windows and `python3` elsewhere."
+        },
+        "roll.replPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to Roll's repl.py. Empty means search upward from the open file's folder."
+        }
+      }
+    }
+  }
+}

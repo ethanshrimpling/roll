@@ -1,0 +1,17 @@
+# Block scoping, repeat, %, and comparisons.
+let total = 0;
+let label = "outer";
+
+repeat (4) {
+  total = total + 1;
+  let label = "inner";       # shadows the outer label inside this block only
+  if (total % 2 == 0) {
+    print label + " even " + total;
+  } else {
+    print label + " odd " + total;
+  }
+}
+
+print label;
+print total * 1.5;
+print not (total != 4);

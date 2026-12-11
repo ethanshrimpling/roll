@@ -1,0 +1,11 @@
+{
+  "dice": {
+    "max_count": 100,
+    "min_sides": 2,
+    "max_sides": 1000
+  },
+  "repl": {
+    "prompt": ">>> ",
+    "continuation_prompt": "... "
+  }
+}

@@ -1,0 +1,22 @@
+# A fixed-number combat round: if/else-if, while, strings, booleans, and logic.
+# (Real dice arrive in Sprint 2; these attack rolls are written in by hand.)
+let enemy_hp = 12;
+let armor = 13;
+let round = 1;
+let fighting = true;
+
+while (fighting) {
+  let attack = 10 + round * 3;          # 13, 16, 19 ...
+  if (attack >= 18) {
+    enemy_hp = enemy_hp - 8;
+    print "round " + round + ": crit! enemy hp " + enemy_hp;
+  } else if (attack >= armor) {
+    enemy_hp = enemy_hp - 4;
+    print "round " + round + ": hit, enemy hp " + enemy_hp;
+  } else {
+    print "round " + round + ": miss";
+  }
+  round = round + 1;
+  fighting = enemy_hp > 0 and round <= 5;
+}
+print "enemy defeated: " + (enemy_hp <= 0);
