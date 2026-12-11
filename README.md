@@ -1,24 +1,46 @@
-# A small working language to start from
+# Roll Language
 
-This folder is a complete language, small on purpose: numbers, the four arithmetic operators, parentheses, `let`, and `print`.  Your team language can start here, so the project needs nothing from any other assignment.
+*description* 
 
+## Installation
+
+Needs:
+Python 3.10 or newer
+git
 ```bash
-python3 repl.py                     # opens the REPL; type: print 1 + 2;
-python3 repl.py samples/hello.lang  # runs one program
-python3 -m unittest discover tests  # runs the tests
+pip install git+https://github.com/ethanshrimpling/roll
 ```
 
-Each stage is one file, and each one does one job:
+## First program
 
-| File | Job |
-|---|---|
-| `lexer.py` | turns source text into tokens |
-| `parser.py` | turns tokens into a tree, by recursive descent |
-| `ast_nodes.py` | the tree's node classes |
-| `interpreter.py` | walks the tree and runs it |
-| `repl.py` | the REPL and the file-runner |
+```
+seed 42;
 
-To add a feature, touch the stages in order.  A new token goes in `lexer.py`, a new rule in `parser.py`, a new node in `ast_nodes.py`, and a new case in `interpreter.py`.  A test in `tests/` goes first, so that you can watch it fail and then pass.
+fun attack(bonus) {
+  return roll 1d20 + bonus;
+}
+
+let strength = roll 4d6 keep highest 3;
+print "strength: " + strength;
+print "attack roll: " + attack(5);
+print "saving throw with advantage: " + roll 1d20 advantage;
+```
+
+Run it with `python3 repl.py samples/first.lang`:
+
+```
+strength: 13
+attack roll: 14
+saving throw with advantage: 8
+```
+
+Or start the REPL with `python3 repl.py` and type `print roll 2d6;`.
+
+---
+
+## Tests
+
+![Tests](https://github.com/ethanshrimpling/roll/actions/workflows/test.yml/badge.svg)
 
 ## Known failure (Sprint 2), fixed in Sprint 3
 
