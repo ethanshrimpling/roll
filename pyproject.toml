@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roll-cs374"
+version = "0.1.0"
+description = "A small dice game scripting language built in CS374"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+roll = "roll.__main__:main"
+
+[tool.setuptools]
+packages = ["roll"]
+
+[tool.setuptools.package-data]
+roll = ["roll.json"]

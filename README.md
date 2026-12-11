@@ -28,7 +28,7 @@ In Sprint 2 the REPL decided whether a block was finished by counting `{` and `}
 
 | Software | Version | Needed for |
 |---|---|---|
-| Roll | 1.0.0 | |
+| Roll | 0.1.0 | |
 | Python | 3.10 or newer; tested on 3.11 (CS374 course container) and 3.13 | Running Roll and its tests |
 | pytest | 9.1.1 (optional) | `python3 -m pytest tests` |
 | tree-sitter CLI | 0.25.10 | Editor extension: `tree-sitter-roll/` tests |
