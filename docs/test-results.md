@@ -10,7 +10,7 @@ Run with `python3 -m unittest discover tests` (or `python3 -m pytest tests`).
 | 1 | 53 | 52 | 1 | The 1 failure was the committed failing dice test (evaluator not built yet) |
 | 2 | 81 | 81 | 0 | Dice evaluator and functions done; Sprint 1's failing test now passes |
 | 3 | 96 | 96 | 0 | Regression tests for bugs 5–8; SEMANTICS.md checked automatically |
-| Final | 101 | 101 | 0 | Adds `--check` for the editor extension; settings moved to `config/roll.json` |
+| Final | 101 | 101 | 0 | Adds `--check` for the editor extension; settings moved to `roll/roll.json` |
 
 ## Final breakdown
 

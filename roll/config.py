@@ -1,4 +1,4 @@
-"""Roll's settings, read once from config/roll.json."""
+"""Roll's settings, read once from roll/roll.json."""
 import json
 import os
 

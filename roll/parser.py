@@ -242,7 +242,7 @@ class Parser:
         token = self.expect("ROLL")
         dice = self.expect("DICE")
         count, sides = (int(part) for part in dice.value.split("d"))
-        limits = config.get()["dice"]              # set in config/roll.json
+        limits = config.get()["dice"]              # set in roll/roll.json
         if count < 1:
             raise LangError("Parse", "dice count must be at least 1", dice.line, dice.col)
         if count > limits["max_count"]:
