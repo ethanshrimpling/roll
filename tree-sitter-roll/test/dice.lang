@@ -1,0 +1,17 @@
+seed 42;
+# <- function.builtin
+#    ^ number
+let strength = roll 4d6 keep highest 3;
+# <- keyword
+#   ^ variable.definition
+#              ^ function.builtin
+#                   ^ constant.builtin
+#                       ^ keyword.modifier
+#                            ^ keyword.modifier
+#                                    ^ number
+print roll 1d20 advantage + strength;
+#     ^ function.builtin
+#          ^ constant.builtin
+#               ^ keyword.modifier
+#                         ^ operator
+#                           ^ variable

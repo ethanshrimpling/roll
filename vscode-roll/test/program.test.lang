@@ -1,0 +1,13 @@
+# SYNTAX TEST "source.roll" "functions, control flow, and strings"
+fun attack(bonus) {
+
+  if (bonus > 2 and not false) {
+
+    return "hit\n";
+
+  }
+  return 0;
+}
+print attack(3);
+
+while (true) { }

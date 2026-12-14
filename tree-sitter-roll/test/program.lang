@@ -1,0 +1,22 @@
+fun attack(bonus) {
+# <- keyword
+#   ^ function
+#          ^ variable.parameter
+  if (bonus > 2 and not false) {
+# ^ keyword.control
+#           ^ operator
+#               ^ keyword.operator
+#                   ^ keyword.operator
+#                       ^ boolean
+    return "hit\n";  # a comment
+#   ^ keyword
+#          ^ string
+#              ^ string.escape
+#                    ^ comment
+  }
+  return 0;
+}
+print attack(3);
+# <- keyword
+#     ^ function.call
+#            ^ number
