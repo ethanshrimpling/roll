@@ -73,7 +73,7 @@ def main(args=None):
             print("usage: roll [FILE [--check]]")
             return 2
         return run_file(files[0], check_only)
-    except config.ConfigError as e:    # a broken config/roll.json, reported with its line and column
+    except config.ConfigError as e:    # a broken roll/roll.json, reported with its line and column
         print(e)
         return 1
 

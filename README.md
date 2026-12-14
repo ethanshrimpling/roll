@@ -1,7 +1,7 @@
 # Roll Language
-The language will serve tabletop game players and designers who want to script rolls without having to do the math by hand.
+The language serves tabletop game players and designers who want to script rolls without having to do the math by hand.
 
-Dice rolls will be a built in value along with tabletop modifiers. Scripts can set seed options to always produce the same rolls for testing.
+Dice rolls are built in value along with tabletop modifiers. Scripts can set seed options to always produce the same rolls for testing.
 
 ## Installation
 
@@ -40,7 +40,7 @@ Or start the REPL with `roll` and type `print roll 2d6;`.
 ![Tests](https://github.com/ethanshrimpling/roll/actions/workflows/test.yml/badge.svg)
 
 ## Documentation
-[Langunage Reference](docs/reference.md)
+[Language Reference](docs/reference.md)
 
 [SEMANTICS.md](SEMANTICS.md)
 

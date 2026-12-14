@@ -6,7 +6,7 @@ PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "roll.json")
 
 
 class ConfigError(Exception):
-    """config/roll.json is missing or isn't valid JSON."""
+    """roll/roll.json is missing or isn't valid JSON."""
 
 
 _settings = None
